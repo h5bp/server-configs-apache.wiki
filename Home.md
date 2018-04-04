@@ -1,3 +1,1 @@
-# Apache Server Configs Wiki
-
-* [[How to enable Apache modules|How to enable Apache modules]].
+https://github.com/h5bp/server-configs-apache
